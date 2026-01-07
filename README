@@ -1,0 +1,162 @@
+# VueTemplate
+
+启动方式
+
+server 文件夹下: python server.py （python 3）(注意文件路径是否正确)
+client 文件夹下: npm run dev
+
+
+
+*** 增强聚类结果的可理解性
+    只放几个关键词，还是难以理解聚类的内容
+
+    对聚类的效果要求高，也就是，两个媒体报道的重点，语义内容显著可分
+
+    选择一个实体后，
+      怎么表现它的数量，连个媒体的差异？？
+      应该用不同颜色的连线，区分两个媒体
+      有个pop窗口，表示文本？？
+      颜色表示差异，
+      怎么表示数量呢？？？
+
+    其它视图的设计更新
+
+    curve可以把多个点连接一起，连续画起来
+    直接在六边形上放词
+
+    查看原始文本，对数据进行分析，否则也不知道结果是否合理，数据里面还有一些标题相同的内容
+
+    或许聚类，需要那么多层级嘛？？？？？
+
+    也可以考虑投影完之后再聚类？？？？
+
+    !!!!!除非用户选择展现全部实体，否则就选几个代表性的展现
+
+
+    ## coverge 的差异程度，是不是要采用相对量呢？？？绝对量是否合理？？？
+
+
+** 数据
+  堕胎法案
+
+  只要找到有个局部聚类层次合理的就行。。。，有一个极端的case，也行
+
+  词，不能是高频词，还得用tf-idf来算。。
+
+
+** 文章对比
+  两类，文章
+
+
+** 目标用户
+  普通用户
+
+** 自动检测
+
+https://towardsdatascience.com/media-bias-detection-using-deep-learning-libraries-in-python-44efef4918d1
+
+左右的偏见
+
+
+** 报道强度怎么计算？？？？？？
+
+文章涉及次数，
+总共报道次数，
+平均报道强度
+
+选择实体人名的时候，有时候只出现姓氏。。。
+
+
+** how to use color ***
+
+Value-Suppressing Uncertainty Palettes
+
+
+
+=======2022.10.26 =======
+央视讨论
+
+袁晓如，陈帅，陈昕悦，张旋，and 央视人物
+
+访谈要有细节
+
+1. 二十大相关宣传
+   节目，日期，平台，状态，信源
+   不同节目，类型不同，有的一直存在，有的电视只在那一段时间。
+   新媒体首次发布时间
+   传统媒体有个播出时间
+   有节目变更单
+   多个平台会同时播出
+   4类平台：新媒体，电视，广播，国际传播
+   央视网有各类节目单
+   电视频道：16,7
+   广播：十几个
+   新媒体：有个分类
+
+   具体节目有个分类：6类，属于常规类别，还有一些特殊标记的类别，可以加个标识
+
+   周可以涵盖全部信息
+
+   月，只看一些重点节目（如党的二十大）
+
+
+
+   需求：
+      总体运行状态，不同时间有哪些内容，日历，周历，第一步不考虑是否时间修改
+      不同时间点，价值不同，凌晨到早上重要度低
+      重点关系这一天发了哪些内容，然后可以展现哪一天具体时间
+      现在只用excel表展现
+      既可以四个平台总览，也可以是单独平台展现
+      看未来的一天、周的排布，重点时间排布，一个月
+      默认看周的内容，基于日、周、月的前后选择时间轴，然后一些特殊时间段
+      字得大！！！！！！！！
+
+  可视化设计：
+    有个平台的层级结构，可以不同粒度的展开，然后连接一个时间轴，甘特图
+    时间轴可以不是线性的，因为不同时间的节目数量、价值不同
+
+
+
+
+   三大场景：
+      总书记日历
+      总台宣传日历
+      国际传播日历
+
+
+
+
+
+"Fracking" 是指气体开采技术 "hydraulic fracturing" 的缩写。它是通过在地下注入高压水流来裂开岩石层以释放天然气和油的技术。在美国总统辩论中，有关 fracking 的讨论通常围绕着它的经济和环境影响，以及它是否应该作为国家能源政策的一部分而被推广
+
+
+通过对比表示出差异，但是这种差异是否是偏见！！！！也依赖于人的主观判断！！！！当立场不同时，判断也不同。。。。。
+也有bias。。。
+
+把一些可能的bias的词，统计出来。ChatGPT
+
+
+
+应该要加上一些相对量，绝对量依赖，总文章数量
+
+
+
+Divisive clustering is more efficient if we do not generate a complete hierarchy all the way down to individual data leaves. The time complexity of a naive agglomerative clustering is O(n3) because we exhaustively scan the N x N matrix dist_mat for the lowest distance in each of N-1 iterations. Using priority queue data structure we can reduce this complexity to O(n2logn). By using some more optimizations it can be brought down to O(n2). Whereas for divisive clustering given a fixed number of top levels, using an efficient flat algorithm like K-Means, divisive algorithms are linear in the number of patterns and clusters.
+
+
+
+需要注意的是，由于 Element UI 的组件样式是通过 SCSS 文件编译生成的 CSS 样式，因此在修改样式时，最好使用自定义的 class，并在该 class 后面添加子选择器来修改组件的样式，以避免影响到其他组件的样式。
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,40 @@
+# tmpleate
+
+> A Vue.js project
+
+## Build Setup
+
+``` bash
+# install dependencies
+npm install
+
+# serve with hot reload at localhost:8080
+npm run dev
+
+# build for production with minification
+npm run build
+
+# build for production and view the bundle analyzer report
+npm run build --report
+```
+
+For a detailed explanation on how things work, check out the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
+
+
+pip install xxx==yyy -i http://pypi.douban.com/simple/ --trusted-host pypi.douban.com --user
+
+
+pip install sentence_transformers -i http://pypi.douban.com/simple/ --trusted-host pypi.douban.com --user
+
+pip install spacy -i http://pypi.douban.com/simple/ --trusted-host pypi.douban.com --user
+
+查看占用端口
+lsof -i:22026
+
+设置反向代理
+
+https://vis.pku.edu.cn/biasvis/
+
+连接后要加上"/"
+
+相似有一定的范围可以定义，差异千差万别，能定义嘛？？？？

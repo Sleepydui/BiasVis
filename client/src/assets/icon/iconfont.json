@@ -1,0 +1,23 @@
+{
+  "id": "3846017",
+  "name": "bias",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "7470977",
+      "name": "Cursor",
+      "font_class": "click",
+      "unicode": "e6bd",
+      "unicode_decimal": 59069
+    },
+    {
+      "icon_id": "7834345",
+      "name": "plus",
+      "font_class": "brush",
+      "unicode": "e8fe",
+      "unicode_decimal": 59646
+    }
+  ]
+}
